@@ -1,5 +1,27 @@
 # Blog API Documentation
 
+Welcome to the Blog API documentation. This section provides an overview of the available endpoints, authentication methods, and usage guidelines.
+
+## Contents
+
+- [OpenAPI (Full API Spec)](openapi.yaml)
+- [Authentication](authentication.md)
+- [Users API](api-users.md)
+- [Blogs API](api-blogs.md)
+- [Comments API](api-comments.md)
+- [Likes API](api-likes.md)
+- [Error Handling Guide](guides-error-handling.md)
+- [Rate Limiting Guide](guides-rate-limiting.md)
+
+## Using the OpenAPI spec in GitBook
+
+- Import docs/openapi.yaml into GitBook as an OpenAPI file to
+  generate interactive reference pages for all routes.
+- Base URL is configured as http://localhost:3000/api/v1; adjust the
+  server URL in docs/openapi.yaml if your deployment URL differs.
+
+# Blog API Documentation
+
 Welcome to the Blog API backend documentation. This project is a RESTful backend built with Node.js, TypeScript, Express, and MongoDB, designed to power a blogging platform with authentication, blog management, comments, likes, and basic admin tooling.
 
 ## What You Can Do
